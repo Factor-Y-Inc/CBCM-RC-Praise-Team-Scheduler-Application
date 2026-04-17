@@ -1,0 +1,54 @@
+[
+  {
+    "change_id": "change_00001",
+    "changed_at": "2026-04-17T22:15:35.694130",
+    "changed_by": "ui_user",
+    "service_id": "service_000001",
+    "quarter_key": "2026-Q1",
+    "action_type": "assign",
+    "before_assignment": null,
+    "after_assignment": {
+      "assignment_id": "assignment_00001",
+      "service_id": "service_000001",
+      "quarter_key": "2026-Q1",
+      "role_id": "role_000004",
+      "person_id": "person_000024",
+      "position_index": 0,
+      "source": "manual",
+      "baseline_sync_batch_id": "",
+      "override_reason": "",
+      "availability_conflict": "none",
+      "notes": "",
+      "created_at": "2026-04-17T22:15:35.694116",
+      "updated_at": "2026-04-17T22:15:35.694121"
+    },
+    "reason": "",
+    "affected_sync_batch_id": ""
+  },
+  {
+    "change_id": "change_00002",
+    "changed_at": "2026-04-17T22:15:42.821260",
+    "changed_by": "ui_user",
+    "service_id": "service_000001",
+    "quarter_key": "2026-Q1",
+    "action_type": "unassign",
+    "before_assignment": {
+      "assignment_id": "assignment_00001",
+      "service_id": "service_000001",
+      "quarter_key": "2026-Q1",
+      "role_id": "role_000004",
+      "person_id": "person_000024",
+      "position_index": 0,
+      "source": "manual",
+      "baseline_sync_batch_id": "",
+      "override_reason": "",
+      "availability_conflict": "none",
+      "notes": "",
+      "created_at": "2026-04-17T22:15:35.694116",
+      "updated_at": "2026-04-17T22:15:35.694121"
+    },
+    "after_assignment": null,
+    "reason": "Manual unassign from board",
+    "affected_sync_batch_id": ""
+  }
+]

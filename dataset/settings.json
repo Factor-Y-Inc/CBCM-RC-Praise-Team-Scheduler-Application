@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0.0",
+  "timezone": "America/Toronto",
+  "locale": "en-CA",
+  "quarter_config": {
+    "quarter_start_month": 3,
+    "labels": {
+      "Q1": "Q1",
+      "Q2": "Q2",
+      "Q3": "Q3",
+      "Q4": "Q4"
+    },
+    "default_view": "current",
+    "include_previous_quarter_for_history": true
+  },
+  "output": {
+    "docx_template_path": "",
+    "output_folder": "output",
+    "page_layout": {
+      "orientation": "landscape",
+      "header_fill_color": "#fff176",
+      "body_fill_color": "#eeeeee",
+      "border_weights": {
+        "inner": 1,
+        "outer": 2,
+        "month_separator": 2
+      },
+      "column_widths": [
+        1.2,
+        3.8,
+        1.2,
+        1.2,
+        1.4,
+        2.0,
+        1.2,
+        1.8,
+        1.8,
+        1.8
+      ]
+    }
+  },
+  "ui": {
+    "last_open_quarter_key": "",
+    "show_unavailable_warning": true
+  },
+  "id_counters": {
+    "person": 39,
+    "role": 9,
+    "team": 1,
+    "service": 15,
+    "availability": 1,
+    "assignment": 126,
+    "change": 1,
+    "sync_batch": 1
+  }
+}

@@ -1,0 +1,742 @@
+[
+  {
+    "service_id": "service_000001",
+    "service_date": "2026-03-01",
+    "service_type": "sunday",
+    "month_key": "2026-03",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "聖哉三一 (HL5)",
+        "title_zh": "聖哉三一 (HL5)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "坐在寶座上聖潔羔羊 (1132)",
+        "title_zh": "坐在寶座上聖潔羔羊 (1132)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "十字架 (破)",
+        "title_zh": "十字架 (破)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "榮美恩主 (1217)",
+        "title_zh": "榮美恩主 (1217)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000002",
+    "service_date": "2026-03-08",
+    "service_type": "sunday",
+    "month_key": "2026-03",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "生命湧出讚美 (心)",
+        "title_zh": "生命湧出讚美 (心)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "紋漢活看清 (救)",
+        "title_zh": "紋漢活看清 (救)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "信靠禱告 (1290)",
+        "title_zh": "信靠禱告 (1290)",
+        "highlight_segments": [],
+        "order_index": 3
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000003",
+    "service_date": "2026-03-15",
+    "service_type": "sunday",
+    "month_key": "2026-03",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "信靠耶穌真是甜美 (HL286)",
+        "title_zh": "信靠耶穌真是甜美 (HL286)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "投靠 (破)",
+        "title_zh": "投靠 (破)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "因著十架 (1200)",
+        "title_zh": "因著十架 (1200)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "靠近十架 (HL367)",
+        "title_zh": "靠近十架 (HL367)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000004",
+    "service_date": "2026-03-22",
+    "service_type": "sunday",
+    "month_key": "2026-03",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "你真偉大 (HL12)",
+        "title_zh": "你真偉大 (HL12)",
+        "highlight_segments": [
+          {
+            "color": "yellow",
+            "text": "你真偉大 (HL12)"
+          }
+        ],
+        "order_index": 1
+      },
+      {
+        "title": "萬王之主，萬王之王 (破)",
+        "title_zh": "萬王之主，萬王之王 (破)",
+        "highlight_segments": [
+          {
+            "color": "yellow",
+            "text": "萬王之主，萬王之王 (破)"
+          }
+        ],
+        "order_index": 2
+      },
+      {
+        "title": "有一位神 (1018)",
+        "title_zh": "有一位神 (1018)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "一生倚靠你 (1180)",
+        "title_zh": "一生倚靠你 (1180)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000005",
+    "service_date": "2026-03-29",
+    "service_type": "sunday",
+    "month_key": "2026-03",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "清心敬拜 (1048)",
+        "title_zh": "清心敬拜 (1048)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "谷中百合花 (藍齊)",
+        "title_zh": "谷中百合花 (藍齊)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "奇異的愛 (HL178)",
+        "title_zh": "奇異的愛 (HL178)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "擁抱十架",
+        "title_zh": "擁抱十架",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000006",
+    "service_date": "2026-04-05",
+    "service_type": "sunday",
+    "month_key": "2026-04",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "全心敬拜 (1240)",
+        "title_zh": "全心敬拜 (1240)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "十架犧牲的愛 (1248)",
+        "title_zh": "十架犧牲的愛 (1248)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "基督耶穌今復生 (HL137)",
+        "title_zh": "基督耶穌今復生 (HL137)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "萬王之主、萬王之王 (破)",
+        "title_zh": "萬王之主、萬王之王 (破)",
+        "highlight_segments": [
+          {
+            "color": "yellow",
+            "text": "萬王之主、萬王之王 (破)"
+          }
+        ],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000007",
+    "service_date": "2026-04-12",
+    "service_type": "sunday",
+    "month_key": "2026-04",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "響應 (1156)",
+        "title_zh": "響應 (1156)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "萬有都歸你 (1279)",
+        "title_zh": "萬有都歸你 (1279)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "十架降下 (默詩)",
+        "title_zh": "十架降下 (默詩)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "有福的確據 (HL414)",
+        "title_zh": "有福的確據 (HL414)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "詩班獻詩 (Choir Special)",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000008",
+    "service_date": "2026-04-19",
+    "service_type": "sunday",
+    "month_key": "2026-04",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "來呀！永生俯伏敬拜 (1176)",
+        "title_zh": "來呀！永生俯伏敬拜 (1176)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "神是永活全能 (1008)",
+        "title_zh": "神是永活全能 (1008)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "唯獨恩主 (1129)",
+        "title_zh": "唯獨恩主 (1129)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "不可能的愛 (1243)",
+        "title_zh": "不可能的愛 (1243)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000009",
+    "service_date": "2026-04-26",
+    "service_type": "sunday",
+    "month_key": "2026-04",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "從夜到早 (Mike&HoneyWorship)",
+        "title_zh": "從夜到早 (Mike&HoneyWorship)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "何等恩典 (粵)",
+        "title_zh": "何等恩典 (粵)",
+        "highlight_segments": [
+          {
+            "color": "green",
+            "text": "何等恩典 (粵)"
+          }
+        ],
+        "order_index": 2
+      },
+      {
+        "title": "你成就救恩 (1045)",
+        "title_zh": "你成就救恩 (1045)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "從夜到早，你的話 (天—風)",
+        "title_zh": "從夜到早，你的話 (天—風)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000010",
+    "service_date": "2026-05-03",
+    "service_type": "sunday",
+    "month_key": "2026-05",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "聖潔的你 (1202)",
+        "title_zh": "聖潔的你 (1202)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "仰望十架 (1234)",
+        "title_zh": "仰望十架 (1234)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "謝謝你的愛 (1289)",
+        "title_zh": "謝謝你的愛 (1289)",
+        "highlight_segments": [],
+        "order_index": 3
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000011",
+    "service_date": "2026-05-10",
+    "service_type": "sunday",
+    "month_key": "2026-05",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "高舉承讚頌神恩典",
+        "title_zh": "高舉承讚頌神恩典",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "你真偉大 (HL12)",
+        "title_zh": "你真偉大 (HL12)",
+        "highlight_segments": [
+          {
+            "color": "yellow",
+            "text": "你真偉大 (HL12)"
+          }
+        ],
+        "order_index": 2
+      },
+      {
+        "title": "何等恩典 (粵)",
+        "title_zh": "何等恩典 (粵)",
+        "highlight_segments": [
+          {
+            "color": "green",
+            "text": "何等恩典 (粵)"
+          }
+        ],
+        "order_index": 3
+      },
+      {
+        "title": "主臨聖殿",
+        "title_zh": "主臨聖殿",
+        "highlight_segments": [],
+        "order_index": 4
+      },
+      {
+        "title": "普通的人 (美)",
+        "title_zh": "普通的人 (美)",
+        "highlight_segments": [],
+        "order_index": 5
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000012",
+    "service_date": "2026-05-17",
+    "service_type": "sunday",
+    "month_key": "2026-05",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "我們的神 (讚—粵)",
+        "title_zh": "我們的神 (讚—粵)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "我的名字在你心 (獻)",
+        "title_zh": "我的名字在你心 (獻)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "我的生命獻給你 (讚—粵)",
+        "title_zh": "我的生命獻給你 (讚—粵)",
+        "highlight_segments": [],
+        "order_index": 3
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000013",
+    "service_date": "2026-05-24",
+    "service_type": "sunday",
+    "month_key": "2026-05",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "舉手讚頌 (基)",
+        "title_zh": "舉手讚頌 (基)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "歌頌父神偉大權能 (HL30)",
+        "title_zh": "歌頌父神偉大權能 (HL30)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "主愛大能 (讚7)",
+        "title_zh": "主愛大能 (讚7)",
+        "highlight_segments": [],
+        "order_index": 3
+      },
+      {
+        "title": "轉回 (獻)",
+        "title_zh": "轉回 (獻)",
+        "highlight_segments": [],
+        "order_index": 4
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_000014",
+    "service_date": "2026-05-31",
+    "service_type": "sunday",
+    "month_key": "2026-05",
+    "quarter_key": "2026-Q1",
+    "quarter_label": "Q1",
+    "theme": "",
+    "song_items": [
+      {
+        "title": "你的信實廣大 (HL18)",
+        "title_zh": "你的信實廣大 (HL18)",
+        "highlight_segments": [],
+        "order_index": 1
+      },
+      {
+        "title": "寶貴十架 (讚—粵)",
+        "title_zh": "寶貴十架 (讚—粵)",
+        "highlight_segments": [],
+        "order_index": 2
+      },
+      {
+        "title": "再次將我更新 (小)",
+        "title_zh": "再次將我更新 (小)",
+        "highlight_segments": [],
+        "order_index": 3
+      }
+    ],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "service_id": "service_00015",
+    "service_date": "2026-06-07",
+    "service_type": "sunday",
+    "month_key": "2026-06",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854210",
+    "updated_at": "2026-04-17T22:16:22.854214"
+  },
+  {
+    "service_id": "service_00016",
+    "service_date": "2026-06-14",
+    "service_type": "sunday",
+    "month_key": "2026-06",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854224",
+    "updated_at": "2026-04-17T22:16:22.854226"
+  },
+  {
+    "service_id": "service_00017",
+    "service_date": "2026-06-21",
+    "service_type": "sunday",
+    "month_key": "2026-06",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854233",
+    "updated_at": "2026-04-17T22:16:22.854235"
+  },
+  {
+    "service_id": "service_00018",
+    "service_date": "2026-06-28",
+    "service_type": "sunday",
+    "month_key": "2026-06",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854245",
+    "updated_at": "2026-04-17T22:16:22.854246"
+  },
+  {
+    "service_id": "service_00019",
+    "service_date": "2026-07-05",
+    "service_type": "sunday",
+    "month_key": "2026-07",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854253",
+    "updated_at": "2026-04-17T22:16:22.854254"
+  },
+  {
+    "service_id": "service_00020",
+    "service_date": "2026-07-12",
+    "service_type": "sunday",
+    "month_key": "2026-07",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854261",
+    "updated_at": "2026-04-17T22:16:22.854262"
+  },
+  {
+    "service_id": "service_00021",
+    "service_date": "2026-07-19",
+    "service_type": "sunday",
+    "month_key": "2026-07",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854268",
+    "updated_at": "2026-04-17T22:16:22.854270"
+  },
+  {
+    "service_id": "service_00022",
+    "service_date": "2026-07-26",
+    "service_type": "sunday",
+    "month_key": "2026-07",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854277",
+    "updated_at": "2026-04-17T22:16:22.854278"
+  },
+  {
+    "service_id": "service_00023",
+    "service_date": "2026-08-02",
+    "service_type": "sunday",
+    "month_key": "2026-08",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854285",
+    "updated_at": "2026-04-17T22:16:22.854286"
+  },
+  {
+    "service_id": "service_00024",
+    "service_date": "2026-08-09",
+    "service_type": "sunday",
+    "month_key": "2026-08",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854293",
+    "updated_at": "2026-04-17T22:16:22.854294"
+  },
+  {
+    "service_id": "service_00025",
+    "service_date": "2026-08-16",
+    "service_type": "sunday",
+    "month_key": "2026-08",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854301",
+    "updated_at": "2026-04-17T22:16:22.854303"
+  },
+  {
+    "service_id": "service_00026",
+    "service_date": "2026-08-23",
+    "service_type": "sunday",
+    "month_key": "2026-08",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854310",
+    "updated_at": "2026-04-17T22:16:22.854312"
+  },
+  {
+    "service_id": "service_00027",
+    "service_date": "2026-08-30",
+    "service_type": "sunday",
+    "month_key": "2026-08",
+    "quarter_key": "2026-Q2",
+    "quarter_label": "Q2",
+    "theme": "",
+    "song_items": [],
+    "notes": "",
+    "locked": false,
+    "created_at": "2026-04-17T22:16:22.854319",
+    "updated_at": "2026-04-17T22:16:22.854321"
+  }
+]

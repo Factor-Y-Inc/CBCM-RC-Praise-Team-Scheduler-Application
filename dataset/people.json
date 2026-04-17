@@ -1,0 +1,663 @@
+[
+  {
+    "person_id": "person_000001",
+    "display_name": "饒永宗",
+    "chinese_name": "饒永宗",
+    "email": "raoyongzong@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000002",
+    "display_name": "李嚴美航",
+    "chinese_name": "李嚴美航",
+    "email": "liyanmeihang@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001",
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000003",
+    "display_name": "劉梅佩儀",
+    "chinese_name": "劉梅佩儀",
+    "email": "liumeipeiyi@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001",
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000004",
+    "display_name": "楊偉誠",
+    "chinese_name": "楊偉誠",
+    "email": "yangweicheng@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000005",
+    "display_name": "姚尚賢",
+    "chinese_name": "姚尚賢",
+    "email": "yaoshangxian@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001",
+      "role_000005",
+      "role_000006"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000006",
+    "display_name": "李盧翠珊",
+    "chinese_name": "李盧翠珊",
+    "email": "lilucuishan@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000007",
+    "display_name": "唐利華",
+    "chinese_name": "唐利華",
+    "email": "tanglihua@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001",
+      "role_000004"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000008",
+    "display_name": "鄭鄺志雯",
+    "chinese_name": "鄭鄺志雯",
+    "email": "zhengkuangzhiwen@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000001",
+      "role_000002"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000009",
+    "display_name": "鍾岑蔚琪",
+    "chinese_name": "鍾岑蔚琪",
+    "email": "zhongcenweiqi@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000002"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000010",
+    "display_name": "蕭志承",
+    "chinese_name": "蕭志承",
+    "email": "xiaozhicheng@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000002"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000011",
+    "display_name": "唐周明慧",
+    "chinese_name": "唐周明慧",
+    "email": "tangzhouminghui@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000002"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000012",
+    "display_name": "唐嚴月航",
+    "chinese_name": "唐嚴月航",
+    "email": "tangyanyuehang@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000013",
+    "display_name": "楊課詩韻",
+    "chinese_name": "楊課詩韻",
+    "email": "yangkeshiyun@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000014",
+    "display_name": "梅錦卓",
+    "chinese_name": "梅錦卓",
+    "email": "meijinzhuo@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000015",
+    "display_name": "梅薛仰群",
+    "chinese_name": "梅薛仰群",
+    "email": "meixueyangqun@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000016",
+    "display_name": "王梁淑儀",
+    "chinese_name": "王梁淑儀",
+    "email": "wangliangshuyi@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000017",
+    "display_name": "姚洪逸寧",
+    "chinese_name": "姚洪逸寧",
+    "email": "yaohongyining@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000018",
+    "display_name": "王岑卓穎",
+    "chinese_name": "王岑卓穎",
+    "email": "wangcenzhuoying@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000003"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000019",
+    "display_name": "陳學優",
+    "chinese_name": "陳學優",
+    "email": "chenxueyou@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000004",
+      "role_000005"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000020",
+    "display_name": "李威",
+    "chinese_name": "李威",
+    "email": "liwei@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000004",
+      "role_000005"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000021",
+    "display_name": "周偉強",
+    "chinese_name": "周偉強",
+    "email": "zhouweijiang@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000004",
+      "role_000005"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000022",
+    "display_name": "梁玉堂",
+    "chinese_name": "梁玉堂",
+    "email": "liangyutang@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000004",
+      "role_000005"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000023",
+    "display_name": "叁家興",
+    "chinese_name": "叁家興",
+    "email": "sanjia@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000004",
+      "role_000005"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000024",
+    "display_name": "鍾志明",
+    "chinese_name": "鍾志明",
+    "email": "zhongzhiming@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000004"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000025",
+    "display_name": "夢錦雄",
+    "chinese_name": "夢錦雄",
+    "email": "mengjinxiong@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000005"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000026",
+    "display_name": "梁淦洪",
+    "chinese_name": "梁淦洪",
+    "email": "liangganhong@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000006"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000027",
+    "display_name": "黃維遷",
+    "chinese_name": "黃維遷",
+    "email": "huangweiqian@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000005",
+      "role_000006"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000028",
+    "display_name": "李國友",
+    "chinese_name": "李國友",
+    "email": "liguoyou@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000005",
+      "role_000006"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000029",
+    "display_name": "Daniel",
+    "chinese_name": "",
+    "email": "daniel@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000007"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000030",
+    "display_name": "Nicole",
+    "chinese_name": "",
+    "email": "nicole@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000007",
+      "role_000008"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000031",
+    "display_name": "Belinda",
+    "chinese_name": "",
+    "email": "belinda@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000007",
+      "role_000008"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000032",
+    "display_name": "Bonnie",
+    "chinese_name": "",
+    "email": "bonnie@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000007"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000033",
+    "display_name": "Sean",
+    "chinese_name": "",
+    "email": "sean@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000007"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000034",
+    "display_name": "Elaine",
+    "chinese_name": "",
+    "email": "elaine@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000007"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000035",
+    "display_name": "Florin",
+    "chinese_name": "",
+    "email": "florin@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000008"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000036",
+    "display_name": "Dennis",
+    "chinese_name": "",
+    "email": "dennis@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000008"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000037",
+    "display_name": "Noel",
+    "chinese_name": "",
+    "email": "noel@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000008"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  },
+  {
+    "person_id": "person_000038",
+    "display_name": "Tule",
+    "chinese_name": "",
+    "email": "tule@cbcm.example",
+    "status": "active",
+    "default_team_ids": [],
+    "role_eligibility": [
+      "role_000008"
+    ],
+    "preferred_service_types": [
+      "sunday"
+    ],
+    "notes": "",
+    "created_at": "2026-01-01T00:00:00",
+    "updated_at": "2026-01-01T00:00:00"
+  }
+]

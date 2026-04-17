@@ -1,0 +1,67 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.vimrc
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Google API credentials (keep example, hide actual)
+config/google_credentials.json
+
+# Generated/temporary files
+*.log
+*.tmp
+dataset/.tmp/
+exports/
+dist/
+build/
+seed_from_schedule.py
+
+# Test coverage
+htmlcov/
+.coverage
+.pytest_cache/
+.tox/
+
+# OS
+Thumbs.db
+.DS_Store

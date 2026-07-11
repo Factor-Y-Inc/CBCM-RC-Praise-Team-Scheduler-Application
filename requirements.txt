@@ -1,0 +1,46 @@
+# CBCM RC Praise Team Scheduler Application - Requirements
+# Python 3.9+
+# Updated: April 2026
+
+# ===== GUI Framework =====
+customtkinter>=5.2.2           # Modern Tkinter wrapper with dark mode support
+
+# ===== Data Handling & Validation =====
+pandas>=2.2.2                  # Tabular data manipulation and analysis
+pydantic>=2.8.2                # Data validation using Python type hints
+orjson>=3.10.6                 # Fast JSON serialization/deserialization
+
+# ===== DOCX Generation =====
+python-docx>=1.1.2             # Create and modify Microsoft Word .docx files
+docxtpl>=0.16.8                # Template-based DOCX generation with Jinja2
+
+# ===== Google Calendar Integration =====
+google-api-python-client>=2.141.0  # Google Calendar API client library
+google-auth>=2.33.0            # Google authentication library
+google-auth-oauthlib>=1.2.1    # OAuth 2.0 flow for Google APIs
+google-auth-httplib2>=0.2.0    # HTTP transport adapter for google-auth
+
+# ===== File & Data Persistence =====
+filelock>=3.15.4               # Cross-platform file locking for atomic writes
+
+# ===== Date/Time Utilities =====
+python-dateutil>=2.8.2         # Extensions to standard datetime module
+
+# ===== Excel Support (Optional) =====
+openpyxl>=3.1.0                # Read/write Excel .xlsx files
+
+# ===== Optimization (Optional) =====
+ortools>=9.8.3296              # Google OR-Tools for assignment optimization
+
+# ===== Packaging & Distribution =====
+pyinstaller>=6.3.0             # Package Python app as standalone executable
+
+# ===== Development & Testing (Optional) =====
+pytest>=7.4.3                  # Testing framework
+pytest-cov>=4.1.0              # Code coverage plugin for pytest
+black>=23.12.0                 # Code formatter
+pylint>=3.0.3                  # Code quality checker
+mypy>=1.7.1                    # Static type checker
+
+# ===== Utilities =====
+python-dotenv>=1.0.0           # Load environment variables from .env file
